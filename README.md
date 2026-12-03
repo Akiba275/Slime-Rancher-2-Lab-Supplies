@@ -18,6 +18,14 @@
 
 **可以直接载入旧档。** 首次安装时，商店会按已有地图和天气进度上货。从 0.2.3 升级，如果当天已经进过货，就先保留原货单和余量，换日再从新货源里抽。
 
+### 0.3.1 更新
+
+如果交货失败，商店会先尝试退回新币。还有材料数量需要核对时，商店会暂时停购，把进度写进存档，读档后接着处理。如果已有的货架记录损坏，商店也会暂停销售，避免把当天卖掉的材料重新补满。首次安装模组的原版旧档可以照常开店。
+
+联机购买时，即使房主暂时失去了访客登记，客机也会自动重新登记并找回原订单。哪怕确认时已过了游戏里的午夜，一单也只扣一次钱、交一次货。请房主和所有客机一起升级到 0.3.1。
+
+工坊补给的标题和图标现在可以独立加载。如果当天选中的某种材料加载得慢，其他材料仍可购买，迟到的那一种准备好后会出现在同一张货架上。
+
 ### 联机
 
 房主和每位客机都要安装同一版工坊补给。大家共用房主的货单、售价、钱包和精炼器，最后一件售出后，全队都能看到售罄。重连后能看到当前余量，等待同步时会暂停购买。SR2MP 会用房主进度替换客机当前的进度，加入前请备份或使用专用客机存档。
@@ -25,7 +33,7 @@
 ### 安装与配置
 
 1. Windows 版先安装 MelonLoader 和 Starlight Core Essentials。验证组合为游戏 1.3.0、MelonLoader 0.7.3 x64 和 Starlight 4.0.4。联机另需 Ranching Together（SR2MP）0.3.9。[MelonLoader](https://github.com/LavaGang/MelonLoader/releases) · [Starlight](https://www.nexusmods.com/slimerancher2/mods/60)
-2. 退出游戏，将 **Lab-Supplies-0.3.0.zip** 解压到 `SlimeRancher2.exe` 所在目录。升级时覆盖旧 DLL。解压后应有 `Mods/MaterialShop.dll` 和 `UserData/local.ranch.materialshop/MaterialShop.SR2MP.dll`。[下载 0.3.0](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.0)
+2. 退出游戏，将 **Lab-Supplies-0.3.1.zip** 解压到 `SlimeRancher2.exe` 所在目录。升级时覆盖旧 DLL。解压后应有 `Mods/MaterialShop.dll` 和 `UserData/local.ranch.materialshop/MaterialShop.SR2MP.dll`。[下载 0.3.1](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.1)
 3. 启动游戏，在 Starlight 的 **Mods** 列表里找到 **Lab Supplies**。想改价格或库存，可以打开 **Mod Config**，也可以退出游戏编辑 `UserData/MelonPreferences.cfg`。联机时以房主设置为准。
 
 | 设置分组 | 配置项 | 默认值 | 用途说明 |
@@ -54,6 +62,14 @@ The shop restocks once per in-game day. If there are fewer eligible materials th
 
 **You can keep your existing save.** The first time you load it, the shop stocks its shelves using the maps and weather entries you’ve already discovered. Saves upgraded from 0.2.3 keep the rest of their current day’s stock. The larger pool comes into play the following day.
 
+### What's new in 0.3.1
+
+If a delivery fails, the shop can refund your Newbucks even while it’s still sorting out the refinery count. Purchases pause until the count is settled. If you save and quit, the shop picks up where it left off when you reload. A damaged shelf record also pauses sales so that items you’ve already bought don’t restock that day. Existing vanilla saves can still open the shop normally when you first install the mod.
+
+In co-op, if the host loses track of a visitor, the client checks back in and follows up on the same order. Even if the receipt arrives after in-game midnight, you pay once and receive the items once. The host and all clients should update to 0.3.1 together.
+
+The Lab Supplies title and icon now load on their own. If one of today’s materials takes longer to load, you can shop for the others right away. The missing material appears on the same shelf once it’s ready.
+
 ### Multiplayer
 
 The host and every client need the same version of Lab Supplies. Everyone shares the host’s stock, prices, wallet and refinery. Once the last unit is sold, everyone sees it as sold out. Reconnecting brings back the current balance of stock, and purchases pause while the shop is waiting to sync. SR2MP replaces the client’s current progress with the host’s when joining a session, so back up your save or use a dedicated co-op slot.
@@ -61,7 +77,7 @@ The host and every client need the same version of Lab Supplies. Everyone shares
 ### Installation and configuration
 
 1. On Windows, install MelonLoader and Starlight Core Essentials. The tested versions are Slime Rancher 2 1.3.0, MelonLoader 0.7.3 x64 and Starlight 4.0.4. For co-op, also install Ranching Together (SR2MP) 0.3.9. [MelonLoader](https://github.com/LavaGang/MelonLoader/releases) · [Starlight](https://www.nexusmods.com/slimerancher2/mods/60)
-2. Close the game. Extract **Lab-Supplies-0.3.0.zip** into the folder containing `SlimeRancher2.exe`, replacing the old DLL when upgrading. Check for both `Mods/MaterialShop.dll` and `UserData/local.ranch.materialshop/MaterialShop.SR2MP.dll`. [Download 0.3.0](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.0)
+2. Close the game. Extract **Lab-Supplies-0.3.1.zip** into the folder containing `SlimeRancher2.exe`, replacing the old DLL when upgrading. Check for both `Mods/MaterialShop.dll` and `UserData/local.ranch.materialshop/MaterialShop.SR2MP.dll`. [Download 0.3.1](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.1)
 3. Launch the game and look for **Lab Supplies** in Starlight’s **Mods** list. To adjust the shop, open **Mod Config** or close the game and edit `UserData/MelonPreferences.cfg`. In co-op, the host’s settings apply.
 
 | Section | Setting | Default | What it controls |
