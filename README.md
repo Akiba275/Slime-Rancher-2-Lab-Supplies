@@ -4,7 +4,7 @@
 
 ## 中文使用说明
 
-做装置还差两份胶冻石，或是迟迟等不到一缕闪电微粒？下次回温室，可以顺路去立购坊看看。工坊补给共有 **21 种科技材料**。每天从你已解锁的货源里挑 **2 种普通材料，每种 4 件，再加 1 种稀有材料，只有 1 件**。
+做装置还差两份胶冻石，或是迟迟等不到一缕闪电微粒？下次回温室，可以顺路去立购坊看看。工坊补给共有 **21 种科技材料**，其中普通材料 15 种，稀有材料 6 种。默认每天从你已解锁的货源里挑 **2 种普通材料，每种 4 件，再加 1 种稀有材料，只有 1 件**。
 
 立购坊开门后，在温室终端首页往右翻，找那张画着一簇水晶的卡片。点选商品能看到单价、架上余量和精炼器里已有的数量。选好件数付新币，材料就会直接进精炼器，可以拿去做装置。买两件胶冻石花 160 新币。即使从没采到过奇异钻石，也可以买下第一颗，默认 900 新币。图鉴要等你在野外亲手吸进背包才会点亮。钱包或精炼器空间不够时，整单取消。
 
@@ -12,7 +12,7 @@
 
 激活地图节点、揭开迷雾，当地材料就有机会在次日上架。只揭开彩虹原野、还没发现特殊天气时，货架上恰好是胶冻石、深层盐水和奇异钻石。同一种材料有多个产地，抽到它的机会仍和同类的其他材料相同。
 
-天气材料在任何地区都能解锁。天气图鉴点亮**「闪电」**后，风暴玻璃和闪电微粒加入货源。点亮**「旋风」**后，飘浮水晶也会加入。普通的「风」和「雷暴」各有自己的词条。
+天气材料在任何地区都能解锁。天气图鉴点亮「闪电」后，风暴玻璃和闪电微粒加入货源。点亮「旋风」后，飘浮水晶也会加入。普通的「风」和「雷暴」各有自己的词条。
 
 每个游戏日只进一次货。候选少于货位时会全部上架，卖完就要等下一天。当天重开商店、读档或重连，价格和余量都照旧。新解锁的材料和改过的配置从下次补货生效，前一天剩下的库存不会累加。
 
@@ -20,7 +20,7 @@
 
 ### 联机
 
-房主和每位客机都要安装同一版工坊补给。大家共用房主的货单、售价、钱包和精炼器，架上最后一件谁先买到就归谁。重连后能看到当前余量，等待同步时会暂停购买。SR2MP 会用房主进度替换客机当前的进度，加入前请备份或使用专用客机存档。
+房主和每位客机都要安装同一版工坊补给。大家共用房主的货单、售价、钱包和精炼器，最后一件售出后，全队都能看到售罄。重连后能看到当前余量，等待同步时会暂停购买。SR2MP 会用房主进度替换客机当前的进度，加入前请备份或使用专用客机存档。
 
 ### 安装与配置
 
@@ -40,7 +40,7 @@
 
 ## English
 
-Short on Jellystone for a gadget, or still waiting for a Lightning Mote? Stop by ProntoMart the next time you’re back at the Conservatory. Lab Supplies carries **21 Slime Science resources**. Each day it picks **two common materials, four units of each, and one rare material with a single unit for sale** from the supplies you’ve unlocked.
+Short on Jellystone for a gadget, or still waiting for a Lightning Mote? Stop by ProntoMart the next time you’re back at the Conservatory. Lab Supplies carries **21 Slime Science resources**: 15 common and 6 rare. By default, each day it picks **two common materials, four units of each, and one rare material with a single unit for sale** from the supplies you’ve unlocked.
 
 Once ProntoMart opens, scroll right at the Conservatory terminal and look for the card with a cluster of crystals. Select a material to see its price, what’s left on the shelf and how much you already have in the refinery. Choose a quantity, pay in Newbucks and your order goes straight to the refinery, ready for crafting. Two Jellystone cost 160 Newbucks. You can even buy your first Strange Diamond for 900. Its Slimepedia entry will wait until you vac one up in the wild. If you’re short on funds or refinery space, the whole order is cancelled.
 
@@ -56,7 +56,7 @@ The shop restocks once per in-game day. If there are fewer eligible materials th
 
 ### Multiplayer
 
-The host and every client need the same version of Lab Supplies. Everyone shares the host’s stock, prices, wallet and refinery. The last item on the shelf goes to the first buyer. Reconnecting brings back the current balance of stock, and purchases pause while the shop is waiting to sync. SR2MP replaces the client’s current progress with the host’s when joining a session, so back up your save or use a dedicated co-op slot.
+The host and every client need the same version of Lab Supplies. Everyone shares the host’s stock, prices, wallet and refinery. Once the last unit is sold, everyone sees it as sold out. Reconnecting brings back the current balance of stock, and purchases pause while the shop is waiting to sync. SR2MP replaces the client’s current progress with the host’s when joining a session, so back up your save or use a dedicated co-op slot.
 
 ### Installation and configuration
 
