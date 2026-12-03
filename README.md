@@ -1,95 +1,105 @@
 # Lab Supplies · 工坊补给
 
-[中文使用说明](#中文使用说明) · [English](#english)
+[中文使用说明](#中文使用说明) · [English](#english) · [材料一览 / Material catalog](#材料一览-material-catalog)
 
 ## 中文使用说明
 
-做装置还差两份深层盐水？下次回温室，顺路到立购坊花点新币就能补齐。「工坊补给」是《史莱姆牧场 2》里的一家材料小店。0.2.3 版卖胶冻石、深层盐水和奇异钻石。
+做装置还差两份胶冻石，或是迟迟等不到一缕闪电微粒？下次回温室，可以顺路去立购坊看看。工坊补给共有 **21 种科技材料**。每天从你已解锁的货源里挑 **2 种普通材料，每种 4 件，再加 1 种稀有材料，只有 1 件**。
 
-### 在哪儿买，什么时候有货？
+立购坊开门后，在温室终端首页往右翻，找那张画着一簇水晶的卡片。点选商品能看到单价、架上余量和精炼器里已有的数量。选好件数付新币，材料就会直接进精炼器，可以拿去做装置。买两件胶冻石花 160 新币。即使从没采到过奇异钻石，也可以买下第一颗，默认 900 新币。图鉴要等你在野外亲手吸进背包才会点亮。钱包或精炼器空间不够时，整单取消。
 
-立购坊开门后，在温室的终端首页往右翻。原版商店后面那张画着一簇水晶的卡片，就是「工坊补给」。
+### 揭雾与补货
 
-点亮**彩虹原野两个地图节点中的任意一个**，三种材料就都能进货。就算没在野外见过奇异钻石，也可以买到第一颗。
+激活地图节点、揭开迷雾，当地材料就有机会在次日上架。只揭开彩虹原野、还没发现特殊天气时，货架上恰好是胶冻石、深层盐水和奇异钻石。同一种材料有多个产地，抽到它的机会仍和同类的其他材料相同。
 
-- **刚点亮地图？** 如果今天的货单已经定了，下一个游戏日再来。当天重新进店或读档都不会额外补货。
-- **用的是单人旧档？** 如果安装前就已经点亮过其中一个节点，第一次载入旧档时就会按已有进度上货。
+天气材料在任何地区都能解锁。天气图鉴点亮**「闪电」**后，风暴玻璃和闪电微粒加入货源。点亮**「旋风」**后，飘浮水晶也会加入。普通的「风」和「雷暴」各有自己的词条。
 
-### 每天卖什么？
+每个游戏日只进一次货。候选少于货位时会全部上架，卖完就要等下一天。当天重开商店、读档或重连，价格和余量都照旧。新解锁的材料和改过的配置从下次补货生效，前一天剩下的库存不会累加。
 
-| 材料 | 类别 | 基础单价 | 默认售价（新币／件） | 每日库存 |
-| --- | --- | ---: | ---: | ---: |
-| 胶冻石（Jellystone） | 普通 | 40 | 80 | 4 件 |
-| 深层盐水（Deep Brine） | 普通 | 40 | 80 | 4 件 |
-| 奇异钻石（Strange Diamond） | 稀有 | 450 | 900 | 1 件 |
+**可以直接载入旧档。** 首次安装时，商店会按已有地图和天气进度上货。从 0.2.3 升级，如果当天已经进过货，就先保留原货单和余量，换日再从新货源里抽。
 
-按默认设置，两种普通材料和一种稀有材料各有货位，所以解锁后三样每天都有。点一下商品，就能看到单价、今天还剩多少，以及精炼器里已经存了多少。选好数量付过新币，材料就直接进了精炼器，可以拿去做装置。比如刚补货时买两份深层盐水，要花 160 新币，架上还剩两份。
+### 联机
 
-买材料不占背包格。还没发现过奇异钻石的话，在店里看看或买下一颗，都不会提前点亮图鉴。等你在野外亲手把它吸进背包，词条就会照常解锁。
+房主和每位客机都要安装同一版工坊补给。大家共用房主的货单、售价、钱包和精炼器，架上最后一件谁先买到就归谁。重连后能看到当前余量，等待同步时会暂停购买。SR2MP 会用房主进度替换客机当前的进度，加入前请备份或使用专用客机存档。
 
-### 想改售价，或让店里多卖几件？
+### 安装与配置
 
-在 Starlight 打开 **Mod Config**。如果今天的货已经上架，改价或调库存都从下次补货开始生效。
+1. Windows 版先安装 MelonLoader 和 Starlight Core Essentials。验证组合为游戏 1.3.0、MelonLoader 0.7.3 x64 和 Starlight 4.0.4。联机另需 Ranching Together（SR2MP）0.3.9。[MelonLoader](https://github.com/LavaGang/MelonLoader/releases) · [Starlight](https://www.nexusmods.com/slimerancher2/mods/60)
+2. 退出游戏，将 **Lab-Supplies-0.3.0.zip** 解压到 `SlimeRancher2.exe` 所在目录。升级时覆盖旧 DLL。解压后应有 `Mods/MaterialShop.dll` 和 `UserData/local.ranch.materialshop/MaterialShop.SR2MP.dll`。[下载 0.3.0](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.0)
+3. 启动游戏，在 Starlight 的 **Mods** 列表里找到 **Lab Supplies**。想改价格或库存，可以打开 **Mod Config**，也可以退出游戏编辑 `UserData/MelonPreferences.cfg`。联机时以房主设置为准。
 
-| 设置分组 | 配置项 | 默认值 | 用途 |
+| 设置分组 | 配置项 | 默认值 | 用途说明 |
 | --- | --- | ---: | --- |
-| `MaterialShop` | `PriceMultiplier` | 2 | 全店售价倍率。基础单价乘以倍率后四舍五入，最低 1 新币。 |
-| `MaterialShop` | `CommonSlots` / `RareSlots` | 2 / 1 | 每天最多上架几**种**普通／稀有材料。 |
-| `MaterialShop` | `CommonStock` / `RareStock` | 4 / 1 | 上架的每种普通／稀有材料，每天各卖几**件**。 |
-| `MaterialShop_Prices` | `Jellystone` / `DeepBrine` / `StrangeDiamond` | 40 / 40 / 450 | 分别调整胶冻石、深层盐水、奇异钻石的基础单价。 |
+| `MaterialShop` | `PriceMultiplier` | `2` | 全店售价倍率。基础价乘以倍率后按四舍五入（半入）取整，最低 `1` 新币。 |
+| `MaterialShop` | `CommonSlots` / `RareSlots` | `2` / `1` | 每天最多上架几**种**普通／稀有材料（品种货位数）。设为 `0` 则该类别整类不上架。 |
+| `MaterialShop` | `CommonStock` / `RareStock` | `4` / `1` | 上架的每种普通／稀有材料，每天默认可售几**件**。 |
+| `MaterialShop_Prices` | `<配置键>` | 见材料表 | 按材料配置键单独修改基础价（单位：新币，乘倍率前）。 |
+| `MaterialShop_StockOverrides` | `<配置键>` | `-1` | 按材料配置键单独覆盖每日件数：`-1` 跟随类别默认件数，`0` 停卖该材料，正整数指定该材料上架时每天卖几**件**。 |
 
-比如，只把 `CommonSlots` 调成 1，店里每天会从胶冻石和深层盐水里挑一样，卖 4 件。只把 `CommonStock` 调成 1，两样都卖，每样 1 件。想停卖某一类，把它的货位或件数设为 0 即可。多留货位也只会卖本版已有的材料。
-
-### 安装与联机
-
-1. 使用 Windows PC 版《史莱姆牧场 2》，先安装 [MelonLoader](https://github.com/LavaGang/MelonLoader/releases) 和 [Starlight Core Essentials](https://www.nexusmods.com/slimerancher2/mods/60)。本版验证过的组合为游戏 1.3.0、MelonLoader 0.7.3（x64）、Starlight 4.0.4。
-2. 退出游戏，从 [0.2.3 发布页](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.2.3) 下载 **Lab-Supplies-0.2.3.zip**，解压到含 `SlimeRancher2.exe` 的游戏目录。解压后应能找到 `Mods/MaterialShop.dll`。
-3. 启动游戏，在 Starlight 的 **Mods** 列表里查找 **Lab Supplies**，然后载入单人存档。中文游戏界面的商店名为「工坊补给」。
-
-SR2MP 可以选装。一个人玩时，店里照常营业。自己开房、正在连接或已经加入别人的房间时，工坊补给会暂停交易。
+例如，把 `RareSlots` 调到 2，解锁足够货源后每天能买到两种稀有材料。只想在抽到奇异钻石那天多买一颗，就在 `MaterialShop_StockOverrides` 里把 `StrangeDiamond` 改成 2。
 
 ## English
 
-Short on Deep Brine for your next gadget? Stop by ProntoMart next time you’re back at the Conservatory. Lab Supplies adds a little shop to *Slime Rancher 2* where you can spend Newbucks on crafting materials. In 0.2.3 it carries Jellystone, Deep Brine and Strange Diamonds.
+Short on Jellystone for a gadget, or still waiting for a Lightning Mote? Stop by ProntoMart the next time you’re back at the Conservatory. Lab Supplies carries **21 Slime Science resources**. Each day it picks **two common materials, four units of each, and one rare material with a single unit for sale** from the supplies you’ve unlocked.
 
-### Finding the shop and unlocking stock
+Once ProntoMart opens, scroll right at the Conservatory terminal and look for the card with a cluster of crystals. Select a material to see its price, what’s left on the shelf and how much you already have in the refinery. Choose a quantity, pay in Newbucks and your order goes straight to the refinery, ready for crafting. Two Jellystone cost 160 Newbucks. You can even buy your first Strange Diamond for 900. Its Slimepedia entry will wait until you vac one up in the wild. If you’re short on funds or refinery space, the whole order is cancelled.
 
-Once ProntoMart opens, use the terminal at the Conservatory and scroll right past the other shops. Look for the **Lab Supplies** card with a cluster of crystals on it.
+### Finding supplies and restocking
 
-Activate **either of the two map nodes in Rainbow Fields** to unlock all three materials. You can buy your first Strange Diamond even if you’ve never found one in the wild.
+Activate a map node to clear the fog. Materials from that area can appear at the next daily restock. If you’ve only uncovered Rainbow Fields and haven’t discovered any special weather, you’ll find Jellystone, Deep Brine and Strange Diamond on the shelf. Resources found in several regions have the same odds as other materials in their rarity group.
 
-- **Just uncovered the map?** If today’s stock is already set, come back the next in-game day. Reopening the shop or reloading a save from the same day won’t restock it.
-- **Playing an existing single-player save?** If you’d already activated either node before installing the mod, the shop will stock its shelves the first time you load that save.
+Weather discoveries count wherever they happen. The **Lightning Strike** Slimepedia entry unlocks Storm Glass and Lightning Mote. **Cyclone** unlocks Drift Crystal. Ordinary Wind and Thunderstorm have their own entries.
 
-### What’s for sale each day?
+The shop restocks once per in-game day. If there are fewer eligible materials than slots, all of them go on sale. Sold-out items stay sold out until tomorrow. Reopening the shop, reloading a save or reconnecting keeps today’s prices and remaining stock. New discoveries and settings take effect at the next restock. Leftovers don’t carry over.
 
-| Material | Rarity | Base unit price | Default price (Newbucks each) | Daily stock |
-| --- | --- | ---: | ---: | ---: |
-| Jellystone | Common | 40 | 80 | 4 |
-| Deep Brine | Common | 40 | 80 | 4 |
-| Strange Diamond | Rare | 450 | 900 | 1 |
+**You can keep your existing save.** The first time you load it, the shop stocks its shelves using the maps and weather entries you’ve already discovered. Saves upgraded from 0.2.3 keep the rest of their current day’s stock. The larger pool comes into play the following day.
 
-With two common slots and one rare slot, there’s room for all three every day once you’ve unlocked them. Select a material to see the price, how many are left today and how many you already have in the refinery. Choose how many you want and pay with Newbucks. Your order goes straight to the refinery, ready for crafting. Buy two Deep Brine just after a restock, for instance, and you’ll spend 160 Newbucks with two left on the shelf.
+### Multiplayer
 
-Your order won’t take up a Vacpack slot. If you’ve never found a Strange Diamond, browsing the shop or buying one won’t unlock its Slimepedia entry. Vac one up in the wild to unlock it as usual.
+The host and every client need the same version of Lab Supplies. Everyone shares the host’s stock, prices, wallet and refinery. The last item on the shelf goes to the first buyer. Reconnecting brings back the current balance of stock, and purchases pause while the shop is waiting to sync. SR2MP replaces the client’s current progress with the host’s when joining a session, so back up your save or use a dedicated co-op slot.
 
-### Adjusting prices and stock
+### Installation and configuration
 
-Open **Mod Config** in Starlight. If today’s shelves are already stocked, changes to prices or stock take effect at the next daily restock.
+1. On Windows, install MelonLoader and Starlight Core Essentials. The tested versions are Slime Rancher 2 1.3.0, MelonLoader 0.7.3 x64 and Starlight 4.0.4. For co-op, also install Ranching Together (SR2MP) 0.3.9. [MelonLoader](https://github.com/LavaGang/MelonLoader/releases) · [Starlight](https://www.nexusmods.com/slimerancher2/mods/60)
+2. Close the game. Extract **Lab-Supplies-0.3.0.zip** into the folder containing `SlimeRancher2.exe`, replacing the old DLL when upgrading. Check for both `Mods/MaterialShop.dll` and `UserData/local.ranch.materialshop/MaterialShop.SR2MP.dll`. [Download 0.3.0](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.0)
+3. Launch the game and look for **Lab Supplies** in Starlight’s **Mods** list. To adjust the shop, open **Mod Config** or close the game and edit `UserData/MelonPreferences.cfg`. In co-op, the host’s settings apply.
 
 | Section | Setting | Default | What it controls |
 | --- | --- | ---: | --- |
-| `MaterialShop` | `PriceMultiplier` | 2 | Multiplies every base price. Prices round to the nearest whole Newbuck (half up), with a minimum of 1. |
-| `MaterialShop` | `CommonSlots` / `RareSlots` | 2 / 1 | How many **different** common or rare materials can go on sale each day. |
-| `MaterialShop` | `CommonStock` / `RareStock` | 4 / 1 | How many **of each** common or rare material the shop gets per day. |
-| `MaterialShop_Prices` | `Jellystone` / `DeepBrine` / `StrangeDiamond` | 40 / 40 / 450 | Base price for one Jellystone, Deep Brine or Strange Diamond. |
+| `MaterialShop` | `PriceMultiplier` | `2` | Multiplies every base price. Final unit prices round half-up to the nearest whole Newbuck, with a minimum of `1` Newbuck. |
+| `MaterialShop` | `CommonSlots` / `RareSlots` | `2` / `1` | How many **different varieties** of common or rare materials can appear each day. Set to `0` to take that entire category off the shelves. |
+| `MaterialShop` | `CommonStock` / `RareStock` | `4` / `1` | Default daily quantity (**units** for sale) for **each** listed common or rare material. |
+| `MaterialShop_Prices` | `<ConfigKey>` | See catalog | Base price in Newbucks (before `PriceMultiplier`) for each individual material key. |
+| `MaterialShop_StockOverrides` | `<ConfigKey>` | `-1` | Per-material daily unit override: `-1` uses the category’s `CommonStock`/`RareStock`, `0` stops selling that material, and a positive integer sets how many **units** go on sale when it’s picked. |
 
-For example, change only `CommonSlots` to 1 and the shop picks either Jellystone or Deep Brine each day, with 4 for sale. Change only `CommonStock` to 1 and you’ll see both, with 1 of each. Set a category’s slots or stock to 0 to take it off the shelves. Extra slots can only draw from the materials in this version.
+For example, setting `RareSlots` to 2 gives you two different rare materials per day once you’ve unlocked enough of them. To buy a second Strange Diamond on days when it turns up, set `StrangeDiamond` to 2 under `MaterialShop_StockOverrides`.
 
-### Installation and multiplayer
+## 材料一览 Material Catalog
 
-1. On the Windows PC version of *Slime Rancher 2*, install [MelonLoader](https://github.com/LavaGang/MelonLoader/releases) and [Starlight Core Essentials](https://www.nexusmods.com/slimerancher2/mods/60). Version 0.2.3 was tested with game version 1.3.0, MelonLoader 0.7.3 (x64) and Starlight 4.0.4.
-2. Close the game. Download **Lab-Supplies-0.2.3.zip** from the [0.2.3 release page](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.2.3) and extract it into the game folder containing `SlimeRancher2.exe`. The installed file should be `Mods/MaterialShop.dll`.
-3. Launch the game, look for **Lab Supplies** in Starlight’s **Mods** list and load your single-player save. In the Chinese game interface, the shop is called 工坊补给.
+单价单位为新币，默认售价按全店倍率 2 计算。「首个节点」指该区域任一符合条件的节点。单独揭开 Sanctuary 不增加货源。
 
-SR2MP is optional. If you have it installed, you can shop as usual when playing solo. Trading pauses while you’re hosting, connecting to a host or playing in someone else’s session.
+Prices are in Newbucks and include the default 2× multiplier in the **Default** column. “First node” means any qualifying node in the area. The Sanctuary node alone adds no materials.
+
+| 材料 / Material | 配置键 / Config Key | 类别 / Rarity | 基础价 / Base | 默认售价 / Default | 解锁条件 / Unlock Condition |
+| --- | --- | --- | ---: | ---: | --- |
+| 胶冻石 · Jellystone | `Jellystone` | 普通 / Common | 40 | 80 | 彩虹原野首个节点 / First node in Rainbow Fields |
+| 深层盐水 · Deep Brine | `DeepBrine` | 普通 / Common | 40 | 80 | 彩虹原野首个节点 / First node in Rainbow Fields |
+| 辉光矿石 · Radiant Ore | `RadiantOre` | 普通 / Common | 60 | 120 | 灰烬山谷或星光滨岸首个节点 / First node in Ember Valley or Starlight Strand |
+| 嗡嗡蜂蜡 · Buzz Wax | `BuzzWax` | 普通 / Common | 60 | 120 | 灰烬山谷或星光滨岸首个节点 / First node in Ember Valley or Starlight Strand |
+| 丝滑细沙 · Silky Sand | `SilkySand` | 普通 / Common | 80 | 160 | 灰烬山谷或星光滨岸首个节点 / First node in Ember Valley or Starlight Strand |
+| 原油 · Primordy Oil | `PrimordyOil` | 普通 / Common | 80 | 160 | 灰烬山谷首个节点 / First node in Ember Valley |
+| 天然蜂蜜 · Wild Honey | `WildHoney` | 普通 / Common | 100 | 200 | 星光滨岸首个节点 / First node in Starlight Strand |
+| 熔岩粉尘 · Lava Dust | `LavaDust` | 普通 / Common | 100 | 200 | 灰烬山谷西侧火山区节点 / Western volcano node in Ember Valley |
+| 完美雪花 · Perfect Snowflake | `PerfectSnowflake` | 普通 / Common | 80 | 160 | 落粉峭壁首个节点 / First node in Powderfall Bluffs |
+| 史莱姆化石 · Slime Fossil | `SlimeFossil` | 普通 / Common | 100 | 200 | 落粉峭壁首个节点 / First node in Powderfall Bluffs |
+| 锡花瓣 · Tin Petal | `TinPetal` | 普通 / Common | 120 | 240 | 灰色迷宫首个节点，任一入口均可 / First node in Grey Labyrinth (any entrance) |
+| 岩浆蜂巢 · Magma Comb | `MagmaComb` | 普通 / Common | 100 | 200 | 灰色迷宫熔岩区（Lava Depths）节点 / Lava Depths node in Grey Labyrinth |
+| 水绿玻璃 · Aqua Glass | `AquaGlass` | 普通 / Common | 100 | 200 | 灰色迷宫水利设施区（Waterworks，Aquarium 节点） / Waterworks (Aquarium node) in Grey Labyrinth |
+| 梦幻泡泡 · Dream Bubble | `DreamBubble` | 普通 / Common | 120 | 240 | 灰色迷宫梦境区（Dream Land）节点 / Dream Land node in Grey Labyrinth |
+| 黑靛蓝晶石 · Black Indigonium | `BlackIndigonium` | 普通 / Common | 100 | 200 | 灰色迷宫棱镜核心周边（Prismacore Surroundings）节点 / Prismacore Surroundings node in Grey Labyrinth |
+| 奇异钻石 · Strange Diamond | `StrangeDiamond` | 稀有 / Rare | 450 | 900 | 彩虹原野、灰烬山谷、星光滨岸、落粉峭壁、灰色迷宫中任一区域的首个节点 / First node in any of Rainbow Fields, Ember Valley, Starlight Strand, Powderfall Bluffs or Grey Labyrinth |
+| 太阳液 · Sun Sap | `SunSap` | 稀有 / Rare | 500 | 1000 | 落粉峭壁首个节点，或灰色迷宫生态园（Terrarium）任一节点 / First node in Powderfall Bluffs, or any Terrarium node in Grey Labyrinth |
+| 蜂王浆 · Royal Jelly | `RoyalJelly` | 稀有 / Rare | 500 | 1000 | 灰色迷宫棱镜核心周边（Prismacore Surroundings）节点 / Prismacore Surroundings node in Grey Labyrinth |
+| 风暴玻璃 · Storm Glass | `StormGlass` | 稀有 / Rare | 240 | 480 | 天气图鉴「闪电」已解锁 / Weather Slimepedia entry "Lightning Strike" unlocked |
+| 闪电微粒 · Lightning Mote | `LightningMote` | 稀有 / Rare | 280 | 560 | 天气图鉴「闪电」已解锁 / Weather Slimepedia entry "Lightning Strike" unlocked |
+| 飘浮水晶 · Drift Crystal | `DriftCrystal` | 稀有 / Rare | 240 | 480 | 天气图鉴「旋风」已解锁 / Weather Slimepedia entry "Cyclone" unlocked |
