@@ -11,7 +11,7 @@
 ### 安装
 
 1. 先安装 MelonLoader 和 Starlight Core Essentials。Windows 版游戏 1.3.0 已验证可搭配 MelonLoader 0.7.3 x64、Starlight 4.0.4 使用。[MelonLoader](https://github.com/LavaGang/MelonLoader/releases) · [Starlight](https://www.nexusmods.com/slimerancher2/mods/60)
-2. 退出游戏，将 `Lab-Supplies-0.3.1.zip` 解压到 `SlimeRancher2.exe` 所在目录，保留压缩包里的文件夹结构。升级时覆盖旧版文件。[下载工坊补给](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.1)
+2. 退出游戏，将 `Lab-Supplies-0.3.2.zip` 解压到 `SlimeRancher2.exe` 所在目录，保留压缩包里的文件夹结构。升级时覆盖旧版文件。[下载工坊补给](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.2)
 
 联机可使用 Ranching Together（SR2MP）0.3.9。房主和所有队友都要装同一版工坊补给，大家共用一份库存。SR2MP 会用房主进度替换客机的当前进度，加入前请备份或使用专用联机存档。
 
@@ -26,7 +26,7 @@ Once ProntoMart opens, scroll right on the terminal’s shop screen and look for
 ### Installation
 
 1. Install MelonLoader and Starlight Core Essentials. The tested Windows setup is Slime Rancher 2 1.3.0 with MelonLoader 0.7.3 x64 and Starlight 4.0.4. [MelonLoader](https://github.com/LavaGang/MelonLoader/releases) · [Starlight](https://www.nexusmods.com/slimerancher2/mods/60)
-2. Close the game and extract `Lab-Supplies-0.3.1.zip` into the folder containing `SlimeRancher2.exe`. Preserve the folder structure and replace the old files if you’re updating. [Download Lab Supplies](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.1)
+2. Close the game and extract `Lab-Supplies-0.3.2.zip` into the folder containing `SlimeRancher2.exe`. Preserve the folder structure and replace the old files if you’re updating. [Download Lab Supplies](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.2)
 
 **Playing co-op?** Lab Supplies supports Ranching Together (SR2MP) 0.3.9. The host and every player need the same version of Lab Supplies, and everyone shops from the same stock. SR2MP replaces a joining player’s current progress with the host’s, so back up your save or use a dedicated co-op slot.
 
