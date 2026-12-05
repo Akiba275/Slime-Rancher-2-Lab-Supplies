@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MaterialShop</AssemblyName>
+    <Version>0.3.4</Version>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <DebugSymbols Condition="'$(Configuration)' == 'Release'">false</DebugSymbols>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Loader)\Tomlet.dll"><Private>false</Private></Reference>
+    <Compile Include="src\*.cs" />
+    <EmbeddedResource Include="art\MineralCounter.bgra.gz" LogicalName="MaterialShop.MineralCounter.bgra.gz" />
+    <EmbeddedResource Include="art\LabSuppliesIcon.png" LogicalName="MaterialShop.art.LabSuppliesIcon.png" />
+    <EmbeddedResource Include="art\LabSuppliesIcon.bgra.gz" LogicalName="MaterialShop.Icon.bgra.gz" />
+  </ItemGroup>
+</Project>

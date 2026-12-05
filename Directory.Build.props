@@ -1,0 +1,19 @@
+<Project>
+  <Import Project="Directory.Build.local.props" Condition="Exists('Directory.Build.local.props')" />
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == ''">$(SR2_GAME_DIR)</GameDir>
+    <Interop>$(GameDir)\MelonLoader\Il2CppAssemblies</Interop>
+    <Loader>$(GameDir)\MelonLoader\net6</Loader>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Interop)\Il2CppSystem.Core.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Interop)\Unity.Localization.dll;$(Interop)\Unity.Addressables.dll;$(Interop)\Unity.ResourceManager.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Interop)\Assembly-CSharp.dll;$(Interop)\Il2Cppmscorlib.dll;$(Interop)\UnityEngine*.dll;$(Interop)\Unity.TextMeshPro.dll;$(Interop)\Unity.InputSystem.dll;$(Loader)\Il2CppInterop.Runtime.dll;$(Loader)\MelonLoader.dll;$(Loader)\0Harmony.dll;$(GameDir)\Mods\Starlight.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <Target Name="CheckGameDir" BeforeTargets="ResolveAssemblyReferences"
+          Condition="'$(GameDir)' == '' or !Exists('$(GameDir)\SlimeRancher2.exe')">
+    <Error Text="Set GameDir to the folder containing SlimeRancher2.exe with -p:GameDir, or set the SR2_GAME_DIR environment variable." />
+  </Target>
+</Project>

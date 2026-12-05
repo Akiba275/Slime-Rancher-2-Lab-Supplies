@@ -11,7 +11,7 @@
 ### 安装
 
 1. 先安装 MelonLoader 和 Starlight Core Essentials。Windows 版游戏 1.3.0 已验证可搭配 MelonLoader 0.7.3 x64、Starlight 4.0.4 使用。[MelonLoader](https://github.com/LavaGang/MelonLoader/releases) · [Starlight](https://www.nexusmods.com/slimerancher2/mods/60)
-2. 退出游戏，将 `Lab-Supplies-0.3.2.zip` 解压到 `SlimeRancher2.exe` 所在目录，保留压缩包里的文件夹结构。升级时覆盖旧版文件。[下载工坊补给](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.2)
+2. 退出游戏，将下载的 `Lab-Supplies` ZIP 解压到 `SlimeRancher2.exe` 所在目录，保留压缩包里的文件夹结构。升级时覆盖旧版文件。[下载最新版](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/latest)
 
 联机可使用 Ranching Together（SR2MP）0.3.9。房主和所有队友都要装同一版工坊补给，大家共用一份库存。SR2MP 会用房主进度替换客机的当前进度，加入前请备份或使用专用联机存档。
 
@@ -26,8 +26,19 @@ Once ProntoMart opens, scroll right on the terminal’s shop screen and look for
 ### Installation
 
 1. Install MelonLoader and Starlight Core Essentials. The tested Windows setup is Slime Rancher 2 1.3.0 with MelonLoader 0.7.3 x64 and Starlight 4.0.4. [MelonLoader](https://github.com/LavaGang/MelonLoader/releases) · [Starlight](https://www.nexusmods.com/slimerancher2/mods/60)
-2. Close the game and extract `Lab-Supplies-0.3.2.zip` into the folder containing `SlimeRancher2.exe`. Preserve the folder structure and replace the old files if you’re updating. [Download Lab Supplies](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/tag/v0.3.2)
+2. Close the game and extract the downloaded `Lab-Supplies` ZIP into the folder containing `SlimeRancher2.exe`. Preserve the folder structure and replace the old files if you’re updating. [Download the latest release](https://github.com/Akiba275/Slime-Rancher-2-Lab-Supplies/releases/latest)
 
 **Playing co-op?** Lab Supplies supports Ranching Together (SR2MP) 0.3.9. The host and every player need the same version of Lab Supplies, and everyone shops from the same stock. SR2MP replaces a joining player’s current progress with the host’s, so back up your save or use a dedicated co-op slot.
 
 Looking for a particular material, or want a little more stock? [Browse the catalog, prices and shop settings](docs/shop-guide.md#english)
+
+## 从源码构建 · Build from source
+
+在 Windows 上准备能构建 `net6.0` 的 .NET SDK。在游戏目录安装 MelonLoader 和 Starlight，然后启动一次游戏，等 MelonLoader 生成 `Il2CppAssemblies`。将下方的 `<game-folder>` 替换成 `SlimeRancher2.exe` 所在目录。构建联机桥接前，还需在同一游戏目录安装 Ranching Together（SR2MP）。
+
+Use a .NET SDK that targets `net6.0` on Windows. Install MelonLoader and Starlight in the game folder and launch the game once so MelonLoader generates `Il2CppAssemblies`. Replace `<game-folder>` below with the folder containing `SlimeRancher2.exe`. Install Ranching Together (SR2MP) in that same folder to build the multiplayer bridge.
+
+```powershell
+dotnet build MaterialShop.csproj -c Release -p:GameDir="<game-folder>"
+dotnet build bridge/MaterialShop.SR2MP.csproj -c Release -p:GameDir="<game-folder>"
+```
